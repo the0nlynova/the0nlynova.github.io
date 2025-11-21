@@ -1,0 +1,40 @@
+/* U2510090 Vafoqulov Baxodir */
+body {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  margin: 30px;
+  background: #f8f9fb;
+  color: #222;
+}
+
+header h1 {
+  font-family: "Georgia", serif;
+  font-size: 36px;
+  color: #1b4f72; 
+}
+
+.desc strong {
+  font-weight: 700; 
+  color: #c0392b; 
+}
+
+h2 {
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.moods {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.moods img {
+  width: 220px;
+  border-radius: 8px;
+  border: 2px solid #ddd; 
+}
+
+footer {
+  margin-top: 30px;
+  text-align: center; 
+}
